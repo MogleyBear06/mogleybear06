@@ -1,5 +1,4 @@
-  
-![229A5166](https://user-images.githubusercontent.com/44917761/234674378-576c15be-edbe-4265-b416-0eba9b43b165.JPG)
+![2nd Team Productions](2ndTeam.jpg)
 
 ### 2nd Team Productions is a Texas-based studio, built by people who make films, that supports filmmakers from concept to premiere. We design and build custom digital tools for each stage of production, so that independent filmmakers, studios, and production companies can pitch, produce, and deliver their work on a platform they own.
   
